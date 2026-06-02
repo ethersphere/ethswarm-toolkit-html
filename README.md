@@ -1,5 +1,8 @@
 # Swarm Toolkit - Astro
 
+> **Maintained by:** devrel team
+
+
 ## 🚀 Project Structure
 
 Inside of your Astro project, you'll see the following folders and files:
